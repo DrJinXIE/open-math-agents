@@ -1,0 +1,530 @@
+{
+ "OAI.Computability.BorderVNP.CoverDeckTower": [
+  [
+   "gamma_antitone",
+   "gamma_antitone_deck_aux"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.CubePhysicalAlignedTally": [
+  [
+   "(broadcast arena.width rows)",
+   "(OAI.Computability.BorderVNP.DiagonalTallyRAM.broadcast arena.width rows)"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.CubePhysicalNativeTally": [
+  [
+   "(broadcast arena.width rows)",
+   "(DiagonalTallyRAM.broadcast arena.width rows)"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.DiagonalCalendarFundedOwnerWordsOnOriginalReports": [
+  [
+   "forallTelescope info.type fun fields _ => do",
+   "forallTelescope info.type fun «fields» _ => do"
+  ],
+  [
+   "for x in fields do",
+   "for x in «fields» do"
+  ],
+  [
+   "let fields := getStructureFields (← getEnv) ``ReturnedCandidateReports",
+   "let «fields» := getStructureFields (← getEnv) ``ReturnedCandidateReports"
+  ],
+  [
+   "let some idx := fields.idxOf? `declared | throwError \"missing the original broadcast equality\"",
+   "let some idx := «fields».idxOf? `declared | throwError \"missing the original broadcast equality\""
+  ]
+ ],
+ "OAI.Computability.BorderVNP.DiagonalCalendarLookupHostKeys": [
+  [
+   "private def inputPosition (fields : Array Expr) (key : Name) : MetaM Nat := do",
+   "private def inputPosition («fields» : Array Expr) (key : Name) : MetaM Nat := do"
+  ],
+  [
+   "let some pos ← fields.findIdxM? (fun x => do return (← x.fvarId!.getUserName).eraseMacroScopes == key) |",
+   "let some pos ← «fields».findIdxM? (fun x => do return (← x.fvarId!.getUserName).eraseMacroScopes == key) |"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.DiagonalCalendarLookupReportTaskImage": [
+  [
+   "let on := seen.choose_spec.1",
+   "let onPin := seen.choose_spec.1"
+  ],
+  [
+   "(fullPin h)) ret on",
+   "(fullPin h)) ret onPin"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.DiagonalCalendarLookupSignedWords": [
+  [
+   "matching",
+   "matchingInputs"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.DiagonalCalendarMeasuredFundedIssue": [
+  [
+   "let fields := mkAppN (← mkConstWithLevelParams ``SignedCalendarAt.frozenIssuedReadbackOfCandidates)",
+   "let «fields» := mkAppN (← mkConstWithLevelParams ``SignedCalendarAt.frozenIssuedReadbackOfCandidates)"
+  ],
+  [
+   "let retained := mkAppN fields #[mkProj ``Prod 0 packet,calls,f]",
+   "let retained := mkAppN «fields» #[mkProj ``Prod 0 packet,calls,f]"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.DiagonalCalendarNativeOpeningHandler": [
+  [
+   "(same : old = frame) (fields : t.OpenFields team old ends ctrl live ports entries ram) :",
+   "(same : old = frame) («fields» : t.OpenFields team old ends ctrl live ports entries ram) :"
+  ],
+  [
+   "t.OpenFields team frame ends ctrl live ports entries ram := same ▸ fields",
+   "t.OpenFields team frame ends ctrl live ports entries ram := same ▸ «fields»"
+  ],
+  [
+   "(aux:=costs) (siteID:=siteKeys) (edgeID:=cableKeys) (he:=edgeEq) (portID:=portKeys) (fields:=issued.1)",
+   "(aux:=costs) (siteID:=siteKeys) (edgeID:=cableKeys) (he:=edgeEq) (portID:=portKeys) («fields»:=issued.1)"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.DiagonalCalendarOriginalReportScan": [
+  [
+   "some given ←",
+   "some earnedChart ←"
+  ],
+  [
+   "mkEq given.getAppArgs",
+   "mkEq earnedChart.getAppArgs"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.DiagonalCalendarOriginalSelectionWriter": [
+  [
+   "private def sourceInput (fields : NameMap Expr) (name : Name) : MetaM Expr := do",
+   "private def sourceInput («fields» : NameMap Expr) (name : Name) : MetaM Expr := do"
+  ],
+  [
+   "let some v := fields.find? name | throwError \"missing original writer input {name}\"",
+   "let some v := «fields».find? name | throwError \"missing original writer input {name}\""
+  ]
+ ],
+ "OAI.Computability.BorderVNP.DiagonalCalendarOriginalStoredCoordinateInputs": [
+  [
+   "let fields ← #[`declaration, `label, `recv, `incoming].mapM (mkProjection point.report)",
+   "let «fields» ← #[`declaration, `label, `recv, `incoming].mapM (mkProjection point.report)"
+  ],
+  [
+   "let proof ← mkAppM ``savedCoordinates (fields ++ #[← recordedDeclaration point, registered])",
+   "let proof ← mkAppM ``savedCoordinates («fields» ++ #[← recordedDeclaration point, registered])"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.DiagonalCalendarPhysicalLookupPlacements": [
+  [
+   "let on := received.1",
+   "let onPin := received.1"
+  ],
+  [
+   "u published on site",
+   "u published onPin site"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.DiagonalCalendarPlannerCandidateSites": [
+  [
+   "(given : claim)",
+   "(evidence : claim)"
+  ],
+  [
+   "⟨claim,given⟩",
+   "⟨claim,evidence⟩"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.DiagonalCalendarReturnedWriterAtExterior": [
+  [
+   "(fields : type_of% p) (seen : fields.bits = JointHeader.observed layout₁ target.val hold₁) =>",
+   "(«fields» : type_of% p) (seen : «fields».bits = JointHeader.observed layout₁ target.val hold₁) =>"
+  ],
+  [
+   "(post target active u fields seen).1) from by",
+   "(post target active u «fields» seen).1) from by"
+  ],
+  [
+   "have fieldsAt : fields = p := PositiveFields.bits_injective (seen.trans (old.property hold₁))",
+   "have fieldsAt : «fields» = p := PositiveFields.bits_injective (seen.trans (old.property hold₁))"
+  ],
+  [
+   "subst fields",
+   "subst «fields»"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.DiagonalCalendarRunsOnOriginalStoredReports": [
+  [
+   "let fields := register.getAppArgs",
+   "let «fields» := register.getAppArgs"
+  ],
+  [
+   "let some next ← whnfUntil fields[fields.size - 4]! ``SignedCalendarAt.frozenNativeNext",
+   "let some next ← whnfUntil «fields»[«fields».size - 4]! ``SignedCalendarAt.frozenNativeNext"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.DiagonalCalendarStoredOriginalReportFamily": [
+  [
+   "forallBoundedTelescope (← inferType coordinates) (some 2) fun fields signature => do",
+   "forallBoundedTelescope (← inferType coordinates) (some 2) fun «fields» signature => do"
+  ],
+  [
+   "unless fields.size == 2 do throwError \"the original cal field or team is missing\"",
+   "unless «fields».size == 2 do throwError \"the original cal field or team is missing\""
+  ],
+  [
+   "let f := fields[0]!",
+   "let f := «fields»[0]!"
+  ],
+  [
+   "let u := fields[1]!",
+   "let u := «fields»[1]!"
+  ],
+  [
+   "mkForallFVars fields point",
+   "mkForallFVars «fields» point"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.DiagonalCalendarStoredReportFactsAtOriginalInputs": [
+  [
+   "forallBoundedTelescope (coordinateType.instantiate1 d) (some fieldNames.size) fun fields coordinateGoal => do",
+   "forallBoundedTelescope (coordinateType.instantiate1 d) (some fieldNames.size) fun «fields» coordinateGoal => do"
+  ],
+  [
+   "for field in fields, name in fieldNames do",
+   "for field in «fields», name in fieldNames do"
+  ],
+  [
+   "arguments",
+   "«arguments»"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.DiagonalCalendarSuppliedOnOriginalReports": [
+  [
+   "forallBoundedTelescope (← inferType acquired) (some 1) fun fields _ => do",
+   "forallBoundedTelescope (← inferType acquired) (some 1) fun «fields» _ => do"
+  ],
+  [
+   "let original := mkAppN packets[0]! fields",
+   "let original := mkAppN packets[0]! «fields»"
+  ],
+  [
+   "let sources := mkProj ``Sigma 0 (mkAppN acquired fields)",
+   "let sources := mkProj ``Sigma 0 (mkAppN acquired «fields»)"
+  ],
+  [
+   "mkLambdaFVars (packets ++ fields ++ teams) kernelProof",
+   "mkLambdaFVars (packets ++ «fields» ++ teams) kernelProof"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.DiagonalExternalFragmentCover": [
+  [
+   "(d : Layout)",
+   "(d : Packing.Directory.Layout)"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.DiagonalFrozenReportSupplyStride": [
+  [
+   "width n (1/",
+   "TeamScales.width n (1/"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.DiagonalHostPublicationAtSiteTerm": [
+  [
+   "let on ← exprToSyntax",
+   "let onPin ← exprToSyntax"
+  ],
+  [
+   "$packet $on))",
+   "$packet $onPin))"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.DiagonalOriginalStoredReportContext": [
+  [
+   "let (chart, tables) ← forallTelescope (← getConstInfo ``FrozenRouteChecks).type fun fields _ => do",
+   "let (chart, tables) ← forallTelescope (← getConstInfo ``FrozenRouteChecks).type fun «fields» _ => do"
+  ],
+  [
+   "return (← throughInput fields route `chargeFit, ← throughInput fields route `values)",
+   "return (← throughInput «fields» route `chargeFit, ← throughInput «fields» route `values)"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.DiagonalRecordedGeometryTerm": [
+  [
+   " on:term:max",
+   " onPin:term:max"
+  ],
+  [
+   "let on ← elabTerm on none",
+   "let onPin ← elabTerm onPin none"
+  ],
+  [
+   "mkProjection on field",
+   "mkProjection onPin field"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.DiagonalSignedCountWordRoom": [
+  [
+   "width n (1/",
+   "TeamScales.width n (1/"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.DiagonalSignedDemandPacket": [
+  [
+   "width n (1/",
+   "TeamScales.width n (1/"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.DiagonalSignedOriginalBankCapacity": [
+  [
+   "width n (1/",
+   "TeamScales.width n (1/"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.DiagonalSignedRawWriterInput": [
+  [
+   "have through :",
+   "have throughHeader :"
+  ],
+  [
+   "exact through",
+   "exact throughHeader"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.DiagonalSignedSeedSchedule": [
+  [
+   "width n (1/",
+   "TeamScales.width n (1/"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.DiagonalTallyMaterialize": [
+  [
+   "(.seq gather emitPair)",
+   "(.seq DiagonalTallyGather.gather emitPair)"
+  ],
+  [
+   " := gather_runs pub",
+   " := DiagonalTallyGather.gather_runs pub"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.DiagonalTallyPacketLookup": [
+  [
+   ",gather,lookupWord",
+   ",DiagonalTallyGather.gather,lookupWord"
+  ],
+  [
+   " := gather_runs pub",
+   " := DiagonalTallyGather.gather_runs pub"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.PackedBankHookWordRoom": [
+  [
+   "width n (1/",
+   "TeamScales.width n (1/"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.PackedBankSelectedWordRoom": [
+  [
+   "width n (1/",
+   "TeamScales.width n (1/"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.PackedFinalAssignedRetained": [
+  [
+   "width order (1/",
+   "TeamScales.width order (1/"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.PackedFinalCellClock": [
+  [
+   "width order (1/",
+   "TeamScales.width order (1/"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.PackedFinalCellSparseClock": [
+  [
+   "width order (1/",
+   "TeamScales.width order (1/"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.PackedFinalCellSupplement": [
+  [
+   "width order (1/",
+   "TeamScales.width order (1/"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.PackedHistoryBoundaryPoints": [
+  [
+   "Slots,width,",
+   "Slots,OAI.Computability.BorderVNP.Cover.AddressCircuit.width,"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.PackedHistoryDenseStep": [
+  [
+   "pack := output e s.input",
+   "pack := CombiningStep.output e s.input"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.PackedHistoryNormalizedGridShape": [
+  [
+   "open Crossing Cover Epoch Packing",
+   "open Crossing Cover _root_.OAI.Computability.BorderVNP.Epoch Packing"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.PackedHistorySubdivisionSites": [
+  [
+   "Slots,width]",
+   "Slots,OAI.Computability.BorderVNP.Cover.AddressCircuit.width]"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.PackedNativeDemandLabels": [
+  [
+   "width n (1/",
+   "TeamScales.width n (1/"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.PackedRoutingLabelBudget": [
+  [
+   "width n (1/",
+   "TeamScales.width n (1/"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.PackedSeedParseCaps": [
+  [
+   "width n (1/",
+   "TeamScales.width n (1/"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.PackedSelectedTreeWork": [
+  [
+   "width n (1/",
+   "TeamScales.width n (1/"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.PackedSubdivisionIncoming": [
+  [
+   "Fintype.sum_sum_type,width,",
+   "Fintype.sum_sum_type,Placement.width,"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.PackedTerminalCandidate": [
+  [
+   "names : Represents p.pack.layout",
+   "names : PublicEndpoints.Represents p.pack.layout"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.PackedTerminalEndpointFields": [
+  [
+   "names : Represents N",
+   "names : Shortening.PublicEndpoints.Represents N"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.PackedTerminalMoveFrame": [
+  [
+   ",Slots,width,",
+   ",Slots,Cover.AddressCircuit.width,"
+  ],
+  [
+   "[Slots,width]",
+   "[Slots,Cover.AddressCircuit.width]"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.PackedTerminalSelection": [
+  [
+   "Slots,width]",
+   "Slots,OAI.Computability.BorderVNP.Cover.AddressCircuit.width]"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.ResidueEntryCircuitIndex": [
+  [
+   "wordValue",
+   "ParseBatchSort.wordValue"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.ShortenPublicMotionBin": [
+  [
+   "Slots, width,",
+   "Slots, OAI.Computability.BorderVNP.Cover.AddressCircuit.width,"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.ShortenPublicPreBatch": [
+  [
+   "Slots,width]",
+   "Slots,OAI.Computability.BorderVNP.Cover.AddressCircuit.width]"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.ShortenPublicRelativeBank": [
+  [
+   "Slots,width]",
+   "Slots,OAI.Computability.BorderVNP.Cover.AddressCircuit.width]"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.ShortenPublicRelativeBatch": [
+  [
+   "Slots,width]",
+   "Slots,OAI.Computability.BorderVNP.Cover.AddressCircuit.width]"
+  ]
+ ],
+ "OAI.Computability.BorderVNP.ShortenPublicRelativeRounds": [
+  [
+   "Slots,width,",
+   "Slots,OAI.Computability.BorderVNP.Cover.AddressCircuit.width,"
+  ]
+ ],
+ "OAI.Computability.VPVNP.RAMTapeSiteSizes": [
+  [
+   ": Program Port",
+   ": Tally.Program Port"
+  ],
+  [
+   "Program.copy",
+   "Tally.Program.copy"
+  ],
+  [
+   "Program.clear",
+   "Tally.Program.clear"
+  ]
+ ],
+ "OAI.Computability.VPVNP.RAMTapeSuccessorRecord": [
+  [
+   "read_runs",
+   "read_runs_record_aux"
+  ]
+ ],
+ "OAI.Computability.VPVNP.ShiftedModeIdentity": [
+  [
+   "doubledEnergy",
+   "Lemmata.FockCircuits.doubledEnergy"
+  ]
+ ],
+ "OAI.Geometry.HyperbolicGroups.ActualLayers": [
+  [
+   "convert h0 using 1\n    congr 1\n    ext face\n    simp",
+   "convert h0 using 1"
+  ]
+ ],
+ "OAI.Geometry.HyperbolicGroups.ActualRawAccount": [
+  [
+   "convert h0 using 1\n    congr 1\n    ext index\n    simp",
+   "convert h0 using 1"
+  ]
+ ],
+ "OAI.Geometry.HyperbolicGroups.RelativeLayers": [
+  [
+   "convert h0 using 1\n    congr 1\n    ext face\n    simp",
+   "convert h0 using 1"
+  ]
+ ],
+ "OAI.Geometry.HyperbolicGroups.RelativeRawAccount": [
+  [
+   "convert h0 using 1\n    congr 1\n    ext index\n    simp",
+   "convert h0 using 1"
+  ]
+ ],
+ "OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementDisk": [
+  [
+   "@support A",
+   "@Equiv.Perm.support A"
+  ]
+ ]
+}

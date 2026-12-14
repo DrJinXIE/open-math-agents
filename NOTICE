@@ -1,0 +1,26 @@
+The sharp direct-sum constant for complex three-tensors
+XIE JIN (@DrJinXIE), 2026. Original contributions under Apache License 2.0.
+OpenAI Codex (GPT-6) assisted with the proof, code, checks and exposition.
+
+Left to Solve
+The formal statement is by @MBMMurad. The comparison snapshot is unchanged.
+The standalone proof reuses its definitions and replaces the open theorem
+by a proposition to prove its negation. See licenses/Left-to-Solve-NOTICE.txt.
+https://github.com/lefttosolve2/open-math-agents/pull/118832
+
+The question text quoted in the source is by Nick Chen (MathOverflow 444412).
+Excerpts are subject to CC BY-SA 4.0. Some quoted material is abridged.
+https://mathoverflow.net/questions/444412
+https://creativecommons.org/licenses/by-sa/4.0/
+
+OpenAI/math, Lean sources under Apache License 2.0.
+https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean
+The local assembly groups source files and adapts imports and selected
+declarations. Details are in audit/groups.json and audit/edits.json.
+The upstream license is included in licenses/OpenAI-math.txt.
+
+FixedPointTheorems, Copyright (c) 2026 harfe, MIT.
+See licenses/FixedPointTheorems.txt and audit/fixed.patch for local changes.
+
+Lemmata is obtained separately by the verifier. The compatibility patch
+is used with the pinned revision identified in verify.py.

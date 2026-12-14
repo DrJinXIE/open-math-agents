@@ -1,0 +1,6 @@
+/.lake/
+/work/
+/lake-manifest.json
+__pycache__/
+*.olean
+*.ilean

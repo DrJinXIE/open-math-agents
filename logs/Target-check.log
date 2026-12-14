@@ -1,0 +1,21 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+The three definitions and proposition match the upstream source.
+Checking OMAStatements.S_mo_444412
+Checking MatrixLinked
+Checking AllLinked
+Checking Target
+OMA.disproof :
+  ¬∃ ε,
+      0 < ε ∧
+        ∀ (a₁ b₁ c₁ a₂ b₂ c₂ : ℕ) (T₁ : OMA.S_mo_444412.Tensor3 a₁ b₁ c₁) (T₂ : OMA.S_mo_444412.Tensor3 a₂ b₂ c₂),
+          (1 / 2 + ε) * (↑(OMA.S_mo_444412.rank T₁) + ↑(OMA.S_mo_444412.rank T₂)) ≤
+            ↑(OMA.S_mo_444412.rank (OMA.S_mo_444412.dsum T₁ T₂))
+'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geo.arbitrarily_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying MatrixLinked
+replaying MatrixLinked
+Replaying AllLinked
+replaying AllLinked
+Replaying Target
+replaying Target
+Target comparison and kernel replay passed.

@@ -1,0 +1,50 @@
+Geo.geometric_lower (prices : Geo.PortPrices) (seed : Geo.Seed) :
+  ∃ K,
+    ∀ k ≥ K,
+      ∀ (s : Geo.Space (k ^ 1000) (k ^ 500) (k ^ 998)),
+        AlgebraicIndependent ℚ s → k * k ^ 2000 ≤ k * OMA.S_mo_444412.rank (Geo.asArray s) + k ^ 2000
+Geo.block_from_inputs (prices : Geo.PortPrices) (seed : Geo.Seed) : SingleBlock.BlockBound
+Geo.negative_from_inputs (prices : Geo.PortPrices) (seed : Geo.Seed) : ¬OMA.S_mo_444412.weakStatement
+Geo.not_H2_from_inputs (prices : Geo.PortPrices) (seed : Geo.Seed) : ¬OMA.R_mo_444412_R1.H2
+'Geo.independent_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geo.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geo.differential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geo.generic_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geo.twirl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geo.irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geo.saturate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geo.merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geo.rank_to_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geo.graph_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geo.cut_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geo.price_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geo.planar_of_ports' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geo.graph_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geo.mm_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geo.mm_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geo.block_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geo.array_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geo.array_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geo.geometric_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geo.block_from_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geo.block_from_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geo.negative_from_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geo.not_H2_from_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Geo.matrix_bound : OAI.LinearAlgebra.MatrixExponent.omega ℂ < 19 / 8
+Geo.matrix_seed : Geo.Seed
+Geo.only_plane (P : OAI.LinearAlgebra.SpectralBooks.SpectralPlacementPrices ℂ Geo.Plane2) :
+  ∃ K,
+    ∀ k ≥ K,
+      ∀ (s : Geo.Space (k ^ 1000) (k ^ 500) (k ^ 998)),
+        AlgebraicIndependent ℚ s → k * k ^ 2000 ≤ k * OMA.S_mo_444412.rank (Geo.asArray s) + k ^ 2000
+Geo.block_via_plane (P : OAI.LinearAlgebra.SpectralBooks.SpectralPlacementPrices ℂ Geo.Plane2) : SingleBlock.BlockBound
+Geo.question_via_plane (P : OAI.LinearAlgebra.SpectralBooks.SpectralPlacementPrices ℂ Geo.Plane2) :
+  ¬OMA.S_mo_444412.weakStatement
+Geo.not_H2_via_plane (P : OAI.LinearAlgebra.SpectralBooks.SpectralPlacementPrices ℂ Geo.Plane2) : ¬OMA.R_mo_444412_R1.H2
+'OAI.LinearAlgebra.MatrixExponent.upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geo.matrix_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geo.matrix_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geo.only_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geo.block_via_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geo.question_via_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geo.not_H2_via_plane' depends on axioms: [propext, Classical.choice, Quot.sound]

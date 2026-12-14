@@ -1,0 +1,14 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Lean kernel replay of each named module with its compiled imports.
+leanchecker -v OAI.LinearAlgebra.MatrixExponent.UpperBound
+replaying OAI.LinearAlgebra.MatrixExponent.UpperBound
+exit 0 seconds 11.1
+leanchecker -v OAI.LinearAlgebra.SpectralBooks.EveryField
+replaying OAI.LinearAlgebra.SpectralBooks.EveryField
+exit 0 seconds 19.8
+leanchecker -v MatrixLinked
+replaying MatrixLinked
+exit 0 seconds 4.1
+leanchecker -v AllLinked
+replaying AllLinked
+exit 0 seconds 3.53
